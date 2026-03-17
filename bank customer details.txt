@@ -1,0 +1,55 @@
+       Bank customer details
+INTRODUCTION:
+1. Purpose
+This document describes the requirements for a system that manages bank customer details, including personal information, account data, and transaction history.
+2 .Scope
+The system will:
+*Store and manage customer personal details
+*Maintain account information
+*Track transactions
+*Provide secure access to authorized users
+3 .Definitions
+Customer: A person holding a bank account
+Account: Financial record associated with a customer
+Transaction: Any financial activity (deposit, withdrawal, transfer)
+4. Overall Description
+*Product Perspective
+The system may be A standalone application  or Integrated with core banking systems
+5. Product Functions
+*Add new customer
+*Update customer details
+*Delete customer record
+*View customer profile
+*Manage accounts
+*Track transactions
+6.User Classes
+Admin: Full access
+Bank Staff: Limited access (view/update)
+Customer (optional): View own details
+5. Operating Environment
+Web-based (browser)
+Mobile app (optional)
+6. Functional Requirements
+*Customer Management
+*System shall allow adding new customers
+*System shall store:
+Name
+Date of Birth
+Address
+Phone Number
+Email
+ID Proof (Aadhaar/PAN)
+ *System shall allow updating customer details
+*System shall allow deleting customer records
+
+7. Non-Functional Requirements
+*Performance
+ *Security
+*Secure login (password encryption)
+*Data privacy compliance
+*Backup and recovery
+*Usability
+*User-friendly interface
+*Simple navigation
+8.conculsion
+The Bank Customer Details System is designed to efficiently manage, store, and process customer information in a secure and organized manner. 
